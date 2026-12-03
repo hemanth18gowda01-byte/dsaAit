@@ -56,3 +56,13 @@ class Student:
         self.branch=branch
         self.department=department
         self.subjects=Subjects(0,0,0,0,0)
+
+if __name__=="__main__":
+    student1=Student("John",20,"USN001","CSE","Engineering")
+    student1.subjects.addTheMarksToKannada(85)
+    student1.subjects.addTheMarksToEnglish(90)
+    student1.subjects.addTheMarksToPhysics(95)
+    student1.subjects.addTheMarksToChemistry(80)
+    student1.subjects.addTheMarksToMathematics(88)
+
+    print(student1.getStudentDetails())
