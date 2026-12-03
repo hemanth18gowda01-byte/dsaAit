@@ -27,4 +27,20 @@ class Student:
         self.age=age
         self.USN=USN
         self.branch=branch
-        self.deparment=department
+        self.department=department
+        self.subjects=Subjects(0,0,0,0,0)
+
+    def addStudentDetails(self,name,age,USN,branch,department):
+        self.name=name
+        self.age=age
+        self.USN=USN
+        self.branch=branch
+        self.department=department
+
+    def addMarksToSubjects(self,KannadaMarks,EnglishMarks,PhysicsMarks,ChemistryMarks,MathematicsMarks):
+        marks=Subjects(KannadaMarks,EnglishMarks,PhysicsMarks,ChemistryMarks,MathematicsMarks)
+        marks.addTheMarksToKannada=KannadaMarks
+        marks.addTheMarksToEnglish=EnglishMarks
+        marks.addTheMarksToPhysics=PhysicsMarks
+        marks.addTheMarksToChemistry=ChemistryMarks
+        marks.addTheMarksToMathematics=MathematicsMarks
