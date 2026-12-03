@@ -30,17 +30,29 @@ class Student:
         self.department=department
         self.subjects=Subjects(0,0,0,0,0)
 
-    def addStudentDetails(self,name,age,USN,branch,department):
+    def addStudentDetails(self,name,age,USN,branch,department,subjects):
         self.name=name
         self.age=age
         self.USN=USN
         self.branch=branch
         self.department=department
+        self.subjects=subjects
 
-    def addMarksToSubjects(self,KannadaMarks,EnglishMarks,PhysicsMarks,ChemistryMarks,MathematicsMarks):
-        marks=Subjects(KannadaMarks,EnglishMarks,PhysicsMarks,ChemistryMarks,MathematicsMarks)
-        marks.addTheMarksToKannada=KannadaMarks
-        marks.addTheMarksToEnglish=EnglishMarks
-        marks.addTheMarksToPhysics=PhysicsMarks
-        marks.addTheMarksToChemistry=ChemistryMarks
-        marks.addTheMarksToMathematics=MathematicsMarks
+    def getStudentDetails(self):
+        return f"Name: {self.name}, Age: {self.age}, USN: {self.USN}, Branch: {self.branch}, Department: {self.department}, Subjects: Kannada-{self.subjects.Kannada}, English-{self.subjects.English}, Physics-{self.subjects.Physics}, Chemistry-{self.subjects.Chemistry}, Mathematics-{self.subjects.Mathematics}"
+
+    def removeStudentDetails(self):
+        self.name=None
+        self.age=None
+        self.USN=None
+        self.branch=None
+        self.department=None
+        self.subjects=None
+
+    def updateStudentDetails(self,name,age,USN,branch,department):
+        self.name=name
+        self.age=age
+        self.USN=USN
+        self.branch=branch
+        self.department=department
+        self.subjects=Subjects(0,0,0,0,0)
