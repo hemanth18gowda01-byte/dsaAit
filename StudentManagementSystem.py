@@ -58,7 +58,7 @@ class Student:
         self.subjects=Subjects(0,0,0,0,0)
 
 if __name__=="__main__":
-    student1=Student("John",20,"USN001","CSE","Engineering")
+    student1=Student("Dhanush",19,"USN001","ECE","Engineering")
     student1.subjects.addTheMarksToKannada(85)
     student1.subjects.addTheMarksToEnglish(90)
     student1.subjects.addTheMarksToPhysics(95)
