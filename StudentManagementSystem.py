@@ -6,7 +6,6 @@ class Subjects:
         self.Chemistry=Chemistry
         self.Mathematics=Mathematics
         
-
     def addTheMarksToKannada(self,marks:int):
         self.Kannada=marks
     def addTheMarksToEnglish(self,marks:int):
@@ -17,8 +16,6 @@ class Subjects:
         self.Chemistry=marks
     def addTheMarksToMathematics(self,marks:int):
         self.Mathematics=marks
-    
-    
 
 
 class Student:
@@ -39,7 +36,15 @@ class Student:
         self.subjects=subjects
 
     def getStudentDetails(self):
-        return f"Name: {self.name}, Age: {self.age}, USN: {self.USN}, Branch: {self.branch}, Department: {self.department}, Subjects: Kannada-{self.subjects.Kannada}, English-{self.subjects.English}, Physics-{self.subjects.Physics}, Chemistry-{self.subjects.Chemistry}, Mathematics-{self.subjects.Mathematics}"
+        return (
+            f" Name: {self.name} \n Age: {self.age} \n USN: {self.USN} \n "
+            f"Branch: {self.branch} \n Department: {self.department} \n "
+            "____________________________________________________________\n"
+            f" Subjects:\n Kannada-{self.subjects.Kannada} \n "
+            f"English-{self.subjects.English} \n Physics-{self.subjects.Physics} \n "
+            f"Chemistry-{self.subjects.Chemistry} \n "
+            f"Mathematics-{self.subjects.Mathematics}"
+        )
 
     def removeStudentDetails(self):
         self.name=None
